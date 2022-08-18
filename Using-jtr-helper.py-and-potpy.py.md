@@ -18,3 +18,21 @@ This is an ongoing project.
 
 https://user-images.githubusercontent.com/5957650/185491658-b60f03f4-bf8f-4fd0-a714-42d3ec434d84.mp4
 
+
+You will need to set in jtr-helper.py:
+```
+######## BEGIN CONFIGURATION ########
+johnConf = "/home/awillard/src/john/run/john.conf"
+johnLocalConf = "/home/awillard/src/john/run/john-local.conf"
+jtrLocation = "/home/awillard/src/john/run/john"
+######## END CONFIGURATION   ######## 
+```
+
+You will need to set in potpy.py:
+```
+######## BEGIN CONFIGURATION ########
+potfiles = ["/mnt/d/data/hashcat-6.2.4/hashcat.potfile","/mnt/d/data/hashcat/hashcat.potfile","/mnt/d/data/hashcat6/hashcat.potfile","/home/awillard/src/john/run/john.pot"]
+wordlist_dir = "/mnt/d/data/wordlists/"
+finalFileName = "master.lst"
+######## END CONFIGURATION   ########
+```
